@@ -1,4 +1,4 @@
-= Data Visualization Project =
+**Data Visualization Project**
 Overview of student projects for MIS 376 at AYBU
 
 **Project Theme:** COVID-19 (or the virus, SARS-CoV-2)
