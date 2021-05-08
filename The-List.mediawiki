@@ -1,0 +1,21 @@
+{|
+!Title
+!Project link
+!Author
+|-
+|
+|https://github.com/Mehmet065/COV-D-19-Project
+|[https://github.com/Mehmet065 Mehmet Altıntaş]
+|-
+|Covid-19's Impact on the Economy 
+|
+|[https://github.com/Funalf Fatma Ünal]
+|-
+|Increased unemployment rate due to Covid-19
+|
+|[https://github.com/m-merve M. Merve Akarlar]
+|-
+|
+|
+|} 
+
