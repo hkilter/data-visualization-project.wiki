@@ -1,3 +1,1 @@
-Welcome to the data-visualization-project wiki!
-* [[The Project]]
-* [[The List]]
+See [https://github.com/hkilter/data-visualization-project](https://github.com/hkilter/data-visualization-project) for info.
